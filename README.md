@@ -182,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0596-classes-with-at-least-5-students](https://github.com/Shrutipandey-24/Leetcode_Solutions/tree/master/0596-classes-with-at-least-5-students) |
 | [0610-triangle-judgement](https://github.com/Shrutipandey-24/Leetcode_Solutions/tree/master/0610-triangle-judgement) |
 | [0619-biggest-single-number](https://github.com/Shrutipandey-24/Leetcode_Solutions/tree/master/0619-biggest-single-number) |
+| [0627-swap-sex-of-employees](https://github.com/Shrutipandey-24/Leetcode_Solutions/tree/master/0627-swap-sex-of-employees) |
 | [1179-reformat-department-table](https://github.com/Shrutipandey-24/Leetcode_Solutions/tree/master/1179-reformat-department-table) |
 ## Bit Manipulation
 |  |
