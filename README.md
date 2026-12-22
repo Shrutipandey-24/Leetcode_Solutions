@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Shrutipandey-24/Leetcode_Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0169-majority-element](https://github.com/Shrutipandey-24/Leetcode_Solutions/tree/master/0169-majority-element) |
 | [0300-longest-increasing-subsequence](https://github.com/Shrutipandey-24/Leetcode_Solutions/tree/master/0300-longest-increasing-subsequence) |
+| [0746-min-cost-climbing-stairs](https://github.com/Shrutipandey-24/Leetcode_Solutions/tree/master/0746-min-cost-climbing-stairs) |
 | [0875-koko-eating-bananas](https://github.com/Shrutipandey-24/Leetcode_Solutions/tree/master/0875-koko-eating-bananas) |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/Shrutipandey-24/Leetcode_Solutions/tree/master/1913-maximum-product-difference-between-two-pairs) |
 ## Two Pointers
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0124-binary-tree-maximum-path-sum](https://github.com/Shrutipandey-24/Leetcode_Solutions/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0300-longest-increasing-subsequence](https://github.com/Shrutipandey-24/Leetcode_Solutions/tree/master/0300-longest-increasing-subsequence) |
 | [0509-fibonacci-number](https://github.com/Shrutipandey-24/Leetcode_Solutions/tree/master/0509-fibonacci-number) |
+| [0746-min-cost-climbing-stairs](https://github.com/Shrutipandey-24/Leetcode_Solutions/tree/master/0746-min-cost-climbing-stairs) |
 ## DP on Trees
 |  |
 | ------- |
